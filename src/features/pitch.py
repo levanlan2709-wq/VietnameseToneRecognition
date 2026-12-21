@@ -1,1 +1,0 @@
-"""pitch: scaffold, implementation pending."""

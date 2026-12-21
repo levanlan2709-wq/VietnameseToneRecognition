@@ -1,1 +1,0 @@
-"""windowing: scaffold, implementation pending."""

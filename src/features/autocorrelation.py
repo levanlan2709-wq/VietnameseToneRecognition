@@ -1,1 +1,0 @@
-"""autocorrelation: scaffold, implementation pending."""

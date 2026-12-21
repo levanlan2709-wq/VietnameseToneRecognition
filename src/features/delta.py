@@ -1,1 +1,0 @@
-"""delta: scaffold, implementation pending."""

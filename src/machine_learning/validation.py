@@ -1,1 +1,0 @@
-"""validation: scaffold, implementation pending."""

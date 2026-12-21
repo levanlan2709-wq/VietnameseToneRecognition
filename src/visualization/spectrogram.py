@@ -1,1 +1,0 @@
-"""spectrogram: scaffold, implementation pending."""
