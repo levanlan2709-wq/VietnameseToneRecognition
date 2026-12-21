@@ -1,0 +1,1 @@
+"""smoothing: scaffold, implementation pending."""

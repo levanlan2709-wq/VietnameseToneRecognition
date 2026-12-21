@@ -1,0 +1,1 @@
+"""Home: scaffold, implementation pending."""

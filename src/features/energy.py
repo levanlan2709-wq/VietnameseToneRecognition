@@ -1,0 +1,1 @@
+"""energy: scaffold, implementation pending."""

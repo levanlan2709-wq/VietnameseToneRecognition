@@ -1,0 +1,1 @@
+"""duration: scaffold, implementation pending."""

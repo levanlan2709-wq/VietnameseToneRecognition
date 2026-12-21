@@ -1,0 +1,1 @@
+"""vad: scaffold, implementation pending."""
